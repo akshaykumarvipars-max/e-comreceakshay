@@ -1,0 +1,13 @@
+[build]
+  command = "npm install"
+  functions = "functions"
+  publish = "public"
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["better-sqlite3", "firebase-admin"]
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/server"
+  status = 200
